@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(255, 244, 244);
+}
+
+#form_container {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  height: 100%;
+  background-color: rgb(241, 246, 251);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 5px 0px rgb(207, 203, 203);
+}
+
+#form_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#form_title {
+  font-weight: 550;
+  color: rgb(56, 56, 56);
+  position: relative;
+}
+
+#form_title::after {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 3px;
+  border-radius: 3px;
+  background-color: rgb(184, 184, 184);
+  left: 0;
+  bottom: 0;
+}
+
+.btn_default {
+  background-color: rgb(223, 223, 223);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 550;
+  font-size: 15px;
+  cursor: pointer;
+  gap: 8px;
+  height: fit-content;
+  box-shadow: 1px 1px 2px 0px rgb(207, 203, 203);
+  transition: background-color 0.4s ease;
+}
+.btn_default:hover {
+  background-color: rgb(184, 184, 184);
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  height: 100%;
+}
+
+#input_container {
+  display: grid;
+  gap: 22px;
+}
+
+.form_label {
+  font-size: 12px;
+  color: rgb(184, 184, 184);
+  font-weight: 500;
+}
+
+.input_field {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 1px 1px 8px 0px rgb(207, 203, 203);
+}
+
+.input_field i {
+  display: flex;
+  align-items: center;
+  width: 30px;
+  height: 20px;
+}
+
+.input_box .input_field:focus-within {
+  outline: 2px solid rgb(184, 184, 184);
+}
+
+.form_control {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+}
+
+.form_control:focus {
+  outline: none;
+}
+
+.radio_container {
+  grid-column: span 2;
+}
+
+#genero_inputs {
+  display: flex;
+  gap: 20px;
+}
+
+.radio_box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.form_control[type="radio"] {
+  accent-color: rgb(184, 184, 184);
+}
+
+.icon_senha:hover {
+  cursor: pointer;
+}   
